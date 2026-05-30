@@ -7,38 +7,24 @@ export default function HomeScreen({ navigation }) {
 
             <Text>Home Screen</Text>
 
+
+
             <Button
-                title="Mouse"
+                title="Productos"
                 onPress={() =>
                     navigation.navigate('Product', {
-                        nombre: 'Mouse',
-                        precio: 5000,
-                        descripcion: 'Mouse gamer RGB'
                     })
                 }
             />
 
-            <Button
-                title="Teclado"
+                        <Button
+                title="Perfil"
                 onPress={() =>
-                    navigation.navigate('Product', {
-                        nombre: 'Teclado',
-                        precio: 12000,
-                        descripcion: 'Teclado mecánico'
+                    navigation.navigate('Perfil', {
                     })
                 }
             />
 
-            <Button
-                title="Monitor"
-                onPress={() =>
-                    navigation.navigate('Product', {
-                        nombre: 'Monitor',
-                        precio: 80000,
-                        descripcion: 'Monitor 24 pulgadas'
-                    })
-                }
-            />
 
         </View>
     );

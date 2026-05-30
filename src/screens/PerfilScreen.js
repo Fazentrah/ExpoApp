@@ -1,9 +1,20 @@
-import { View, Text } from 'react-native';
+import { View, Text, Button } from 'react-native';
 
-export default function PerfilScreen() {
+
+export default function PerfilScreen(navegation) {
     return (
         <View>
-            <Text>Pantalla Perfil</Text>
+            <Text>Perfil</Text>
+            <Text>Nombre:Fabri</Text>
+            <Text>Edad:21</Text>
+
+
+
+            <Button
+                title="Volver"
+                onPress={() => navigation.goBack()}
+            />
+
         </View>
     );
 }
